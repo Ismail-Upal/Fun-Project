@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Team Selector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Football Team Selector</h1>
+  </header>
+
+  <main>
+    <section class="left">
+      <div class="search-bar">
+        <input type="text" id="playerInput" placeholder="Search player name..." />
+        <button onclick="handleSearch()">Search</button>
+      </div>
+
+      <div id="searchResults" class="card-container"></div>
+    </section>
+
+    <aside class="right">
+      <h2>Selected Team (0 / 11)</h2>
+      <div id="teamList" class="team-list"></div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
